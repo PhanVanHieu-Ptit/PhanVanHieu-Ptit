@@ -19,7 +19,7 @@
 
 ## 🌐 About Me
 
-- 🏢 Currently at **[Gtel OTS](https://ots.vn/)** as **Middle Developer**
+- 🏢 Currently at **[ION Tech Solutions]** as **Middle Developer**
 - 🛠️ Specialized in **TypeScript, Node.js, React** & distributed systems
 - 💡 Love building 0 → 1 products and optimizing at scale
 - 🎯 Goal: write code more readable than prose
