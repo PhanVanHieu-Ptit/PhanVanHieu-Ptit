@@ -162,7 +162,7 @@
 
 Always open to conversations about **engineering**, **startups**, and **open source**.
 
-<a href="https://linkedin.com/in/hieupv056">
+<a href="https://www.linkedin.com/in/hieupv056/">
   <img src="https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
 
